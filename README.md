@@ -1,5 +1,5 @@
 # Christmas-tree
-Marry Christmas &lt;3
+Merry Christmas &lt;3
 # 3D ASCII Christmas Tree
 
 Python(`tkinter`, `numpy`, `Pillow`)으로 만든 3D 아스키 크리스마스 트리 애니메이션입니다.
